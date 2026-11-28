@@ -1,0 +1,70 @@
+{
+  "modules": 60,
+  "detection": {
+    "RA001": {
+      "rule": "mutable_default",
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 26
+    },
+    "RA002": {
+      "rule": "none_comparison",
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 23
+    },
+    "RA003": {
+      "rule": "bare_except",
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 24
+    },
+    "RA004": {
+      "rule": "unused_import",
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 23
+    },
+    "RA005": {
+      "rule": "redundant_bool_return",
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 29
+    },
+    "RA006": {
+      "rule": "print_in_library",
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 13
+    }
+  },
+  "autofix": {
+    "smells_targeted": 125,
+    "smells_fixed": 125,
+    "fix_rate": 1.0,
+    "compile_rate": 1.0,
+    "behaviour_preserved_rate": 1.0,
+    "comment_preservation_rate": 1.0,
+    "equivalence_cases_run": 2525
+  },
+  "gate": {
+    "ours": {
+      "mutant_rejection_rate": 0.936,
+      "benign_acceptance_rate": 1.0
+    },
+    "compile_only": {
+      "mutant_rejection_rate": 0.0,
+      "benign_acceptance_rate": 1.0
+    }
+  },
+  "mutants": 236,
+  "benign_variants": 180,
+  "mutant_rejection_by_operator": {
+    "change_string": 0.688,
+    "drop_not": 1.0,
+    "flip_comparison": 1.0,
+    "off_by_one": 1.0,
+    "swap_arith": 1.0
+  },
+  "seconds": 13.14
+}

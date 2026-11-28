@@ -1,0 +1,20 @@
+--- a/mod_001.py
++++ b/mod_001.py
+@@ -2,7 +2,7 @@
+ 
+ 
+ def label_of(name: str) -> str:
+-    if name == None:
++    if name is None:
+         return 'unknown'
+     return name.strip().title()
+ 
+@@ -10,7 +10,7 @@
+ def parse_int(text: str) -> int:
+     try:
+         return int(text)
+-    except:
++    except Exception:
+         return 0
+ 
+ 
